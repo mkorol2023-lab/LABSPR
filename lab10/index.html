@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №10 — Цикли в JavaScript</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 24px auto; padding: 0 16px; color: #222; }
+    h1 { color: #0a5a9c; font-size: 24px; }
+    h2 { font-size: 18px; margin-top: 24px; }
+    .hint { background: #eef5fb; border-left: 4px solid #0a5a9c; padding: 10px 12px; margin-bottom: 16px; }
+    button { font-size: 14px; padding: 8px 12px; margin: 4px 6px 4px 0; cursor: pointer; background: #0a5a9c; color: #fff; border: 0; border-radius: 3px; }
+    button:hover { background: #084a80; }
+    button.clear { background: #777; }
+    pre#output { background: #1d1d1b; color: #e6e6e6; padding: 14px; border-radius: 4px; min-height: 80px; overflow-x: auto; white-space: pre; }
+  </style>
+</head>
+<body>
+  <h1>Лабораторна робота №10</h1>
+  <p>Робота з циклами в JavaScript (for, while, do-while, switch, prompt, alert, console.log).</p>
+  <div class="hint">Натисніть кнопку завдання. Дані вводяться у вікні <b>prompt</b>, результат виводиться нижче та в консоль (<b>F12</b> → Console).<br>
+  Варіант визначається за номером у журналі: непарний — Варіант 1, парний — Варіант 2.</div>
+
+  <h2>Варіант 1</h2>
+  <button data-task="v1t1">Завдання 1: ромб із цифр</button>
+  <button data-task="v1t2">Завдання 2: ряд 1 + 1/2 + … + 1/n</button>
+  <button data-task="v1t3">Завдання 3: вгадай число</button>
+
+  <h2>Варіант 2</h2>
+  <button data-task="v2t1">Завдання 1: матриця з 1 та 0</button>
+  <button data-task="v2t2">Завдання 2: геометричний ряд</button>
+  <button data-task="v2t3">Завдання 3: калькулятор</button>
+
+  <h2>Результат</h2>
+  <button class="clear" id="clear">Очистити</button>
+  <pre id="output"></pre>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
